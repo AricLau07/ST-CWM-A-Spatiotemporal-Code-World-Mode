@@ -1,0 +1,463 @@
+{
+  "pulse_frame": 9,
+  "absolute_inclusive_frames": true,
+  "rows": [
+    {
+      "program": [
+        "L",
+        15,
+        "H",
+        "L",
+        "H"
+      ],
+      "neutral_intervals": {
+        "home": [
+          [
+            0,
+            9
+          ],
+          [
+            62,
+            62
+          ],
+          [
+            100,
+            123
+          ]
+        ],
+        "clean": [
+          [
+            0,
+            123
+          ]
+        ],
+        "wall": [
+          [
+            0,
+            123
+          ]
+        ],
+        "inside_L": [
+          [
+            24,
+            47
+          ],
+          [
+            77,
+            85
+          ]
+        ],
+        "stopped_L": [
+          [
+            29,
+            43
+          ]
+        ],
+        "inside_R": [],
+        "stopped_R": []
+      },
+      "command_sha256": "dbaf2022c2fc9766d4d1d86f709f597cd6c788ebd0138c56b849dc22c6d1dd95"
+    },
+    {
+      "program": [
+        "L",
+        28,
+        "H",
+        "L",
+        "H"
+      ],
+      "neutral_intervals": {
+        "home": [
+          [
+            0,
+            9
+          ],
+          [
+            75,
+            75
+          ],
+          [
+            113,
+            123
+          ]
+        ],
+        "clean": [
+          [
+            0,
+            123
+          ]
+        ],
+        "wall": [
+          [
+            0,
+            123
+          ]
+        ],
+        "inside_L": [
+          [
+            24,
+            60
+          ],
+          [
+            90,
+            98
+          ]
+        ],
+        "stopped_L": [
+          [
+            29,
+            56
+          ]
+        ],
+        "inside_R": [],
+        "stopped_R": []
+      },
+      "command_sha256": "756102650d3ebde8246ee0e3ebc355c80ddd0aab12e6e656d251a7ef33a2f833"
+    },
+    {
+      "program": [
+        "L",
+        15,
+        "H",
+        "R",
+        "H"
+      ],
+      "neutral_intervals": {
+        "home": [
+          [
+            0,
+            9
+          ],
+          [
+            62,
+            62
+          ],
+          [
+            100,
+            123
+          ]
+        ],
+        "clean": [
+          [
+            0,
+            123
+          ]
+        ],
+        "wall": [
+          [
+            0,
+            123
+          ]
+        ],
+        "inside_L": [
+          [
+            24,
+            47
+          ]
+        ],
+        "stopped_L": [
+          [
+            29,
+            43
+          ]
+        ],
+        "inside_R": [
+          [
+            77,
+            85
+          ]
+        ],
+        "stopped_R": []
+      },
+      "command_sha256": "8a82feb6756a3a365a81890e5abe1eca0a6a20712aa843bdb72c467d96995830"
+    },
+    {
+      "program": [
+        "L",
+        28,
+        "H",
+        "R",
+        "H"
+      ],
+      "neutral_intervals": {
+        "home": [
+          [
+            0,
+            9
+          ],
+          [
+            75,
+            75
+          ],
+          [
+            113,
+            123
+          ]
+        ],
+        "clean": [
+          [
+            0,
+            123
+          ]
+        ],
+        "wall": [
+          [
+            0,
+            123
+          ]
+        ],
+        "inside_L": [
+          [
+            24,
+            60
+          ]
+        ],
+        "stopped_L": [
+          [
+            29,
+            56
+          ]
+        ],
+        "inside_R": [
+          [
+            90,
+            98
+          ]
+        ],
+        "stopped_R": []
+      },
+      "command_sha256": "a0f67e97f37e03053c960b682329cef96b328ddd4fdfc7c854e9690bdc596293"
+    },
+    {
+      "program": [
+        "R",
+        15,
+        "H",
+        "L",
+        "H"
+      ],
+      "neutral_intervals": {
+        "home": [
+          [
+            0,
+            9
+          ],
+          [
+            62,
+            62
+          ],
+          [
+            100,
+            123
+          ]
+        ],
+        "clean": [
+          [
+            0,
+            123
+          ]
+        ],
+        "wall": [
+          [
+            0,
+            123
+          ]
+        ],
+        "inside_L": [
+          [
+            77,
+            85
+          ]
+        ],
+        "stopped_L": [],
+        "inside_R": [
+          [
+            24,
+            47
+          ]
+        ],
+        "stopped_R": [
+          [
+            29,
+            43
+          ]
+        ]
+      },
+      "command_sha256": "570fb2d6de111894982883ab16bc5f628e33db1de5c6fcb162e0048914a5e048"
+    },
+    {
+      "program": [
+        "R",
+        28,
+        "H",
+        "L",
+        "H"
+      ],
+      "neutral_intervals": {
+        "home": [
+          [
+            0,
+            9
+          ],
+          [
+            75,
+            75
+          ],
+          [
+            113,
+            123
+          ]
+        ],
+        "clean": [
+          [
+            0,
+            123
+          ]
+        ],
+        "wall": [
+          [
+            0,
+            123
+          ]
+        ],
+        "inside_L": [
+          [
+            90,
+            98
+          ]
+        ],
+        "stopped_L": [],
+        "inside_R": [
+          [
+            24,
+            60
+          ]
+        ],
+        "stopped_R": [
+          [
+            29,
+            56
+          ]
+        ]
+      },
+      "command_sha256": "dda61e07968f4379b7a49e0a567f4dee255aa4afd2cc8e80bbbea4f2414cd64a"
+    },
+    {
+      "program": [
+        "R",
+        15,
+        "H",
+        "R",
+        "H"
+      ],
+      "neutral_intervals": {
+        "home": [
+          [
+            0,
+            9
+          ],
+          [
+            62,
+            62
+          ],
+          [
+            100,
+            123
+          ]
+        ],
+        "clean": [
+          [
+            0,
+            123
+          ]
+        ],
+        "wall": [
+          [
+            0,
+            123
+          ]
+        ],
+        "inside_L": [],
+        "stopped_L": [],
+        "inside_R": [
+          [
+            24,
+            47
+          ],
+          [
+            77,
+            85
+          ]
+        ],
+        "stopped_R": [
+          [
+            29,
+            43
+          ]
+        ]
+      },
+      "command_sha256": "6fd5b8f3a5cf7a8e2bf42325c07d6f73699f9bf4fbf3cb26f785d0f91d6dbac6"
+    },
+    {
+      "program": [
+        "R",
+        28,
+        "H",
+        "R",
+        "H"
+      ],
+      "neutral_intervals": {
+        "home": [
+          [
+            0,
+            9
+          ],
+          [
+            75,
+            75
+          ],
+          [
+            113,
+            123
+          ]
+        ],
+        "clean": [
+          [
+            0,
+            123
+          ]
+        ],
+        "wall": [
+          [
+            0,
+            123
+          ]
+        ],
+        "inside_L": [],
+        "stopped_L": [],
+        "inside_R": [
+          [
+            24,
+            60
+          ],
+          [
+            90,
+            98
+          ]
+        ],
+        "stopped_R": [
+          [
+            29,
+            56
+          ]
+        ]
+      },
+      "command_sha256": "b388548a273f20d40da4b30641c647e53a1a4906471888cb004de8ce9ce07a67"
+    }
+  ],
+  "physical_runs": 8,
+  "distinct_issued_commands": 8,
+  "repetitions_per_signal_colour": 0,
+  "no_signal_rehearsals": 0,
+  "carrier": "blue pulse on frame 9, motion branches identical for either colour"
+}

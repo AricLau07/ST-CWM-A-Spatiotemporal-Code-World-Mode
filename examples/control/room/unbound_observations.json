@@ -1,0 +1,45 @@
+{
+  "xy_units": "metres, positive x is right",
+  "width_m": 4.497795090807127,
+  "height_m": 3.1297693321027333,
+  "objects": [
+    {
+      "category": "blue_robot",
+      "center_m": [
+        2.192511286711164,
+        0.7218733028777633
+      ]
+    },
+    {
+      "category": "magenta_landmark",
+      "center_m": [
+        1.2762425216726796,
+        2.2011084276725903
+      ]
+    },
+    {
+      "category": "yellow_landmark",
+      "center_m": [
+        3.163660782563494,
+        2.2009929185990957
+      ]
+    }
+  ],
+  "doors": [
+    {
+      "center_m": [
+        1.2751645779321656,
+        1.604889484447636
+      ],
+      "width_m": 0.8650751121218958
+    },
+    {
+      "center_m": [
+        3.1662590090823564,
+        1.604889484447636
+      ],
+      "width_m": 0.724248931078797
+    }
+  ],
+  "contains_semantic_station_names": false
+}

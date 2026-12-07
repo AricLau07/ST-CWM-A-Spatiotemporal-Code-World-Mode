@@ -1,0 +1,192 @@
+{
+  "planner": "reactive",
+  "frames": 124,
+  "fps": 24,
+  "trigger_atoms": [
+    "blue",
+    "amber"
+  ],
+  "tl": {
+    "and": [
+      {
+        "G": [
+          0,
+          123,
+          "clean"
+        ]
+      },
+      {
+        "G": [
+          0,
+          123,
+          "wall"
+        ]
+      },
+      {
+        "G": [
+          118,
+          123,
+          "home"
+        ]
+      },
+      {
+        "G": [
+          0,
+          123,
+          {
+            "or": [
+              "seen",
+              "home"
+            ]
+          }
+        ]
+      },
+      {
+        "G": [
+          0,
+          123,
+          {
+            "or": [
+              {
+                "not": "blue"
+              },
+              {
+                "and": [
+                  {
+                    "U": [
+                      12,
+                      32,
+                      {
+                        "not": "inA"
+                      },
+                      "inA"
+                    ]
+                  },
+                  {
+                    "U": [
+                      0,
+                      45,
+                      {
+                        "not": "inB"
+                      },
+                      {
+                        "and": [
+                          "inA",
+                          {
+                            "not": "inB"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "F": [
+                      14,
+                      42,
+                      {
+                        "G": [
+                          0,
+                          12,
+                          "stopA"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "U": [
+                      75,
+                      84,
+                      {
+                        "not": "inB"
+                      },
+                      "inB"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "G": [
+          0,
+          123,
+          {
+            "or": [
+              {
+                "not": "amber"
+              },
+              {
+                "and": [
+                  {
+                    "U": [
+                      12,
+                      32,
+                      {
+                        "not": "inB"
+                      },
+                      "inB"
+                    ]
+                  },
+                  {
+                    "U": [
+                      0,
+                      45,
+                      {
+                        "not": "inA"
+                      },
+                      {
+                        "and": [
+                          "inB",
+                          {
+                            "not": "inA"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "F": [
+                      14,
+                      42,
+                      {
+                        "G": [
+                          0,
+                          12,
+                          "stopB"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "U": [
+                      75,
+                      84,
+                      {
+                        "not": "inA"
+                      },
+                      "inA"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "atoms": {
+    "blue": "blue signal rising edge",
+    "amber": "amber signal rising edge",
+    "seen": "either signal has occurred",
+    "home": "distance to start < 0.12m",
+    "clean": "no contact",
+    "wall": "wall clearance >= 0.05m",
+    "inA": "body fully inside A",
+    "inB": "body fully inside B",
+    "stopA": "within 0.16m of A and speed <=0.05m/s",
+    "stopB": "within 0.16m of B and speed <=0.05m/s"
+  }
+}

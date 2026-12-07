@@ -1,0 +1,240 @@
+{
+  "stay_on_table": {
+    "and": [
+      {
+        "U": [
+          185,
+          197,
+          {
+            "not": "stove_on"
+          },
+          "stove_on"
+        ]
+      },
+      {
+        "G": [
+          0,
+          663,
+          {
+            "not": "on_burner"
+          }
+        ]
+      },
+      {
+        "G": [
+          658,
+          663,
+          {
+            "and": [
+              "stove_on",
+              "on_table",
+              {
+                "not": "on_burner"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "visit_before": {
+    "and": [
+      {
+        "U": [
+          185,
+          197,
+          {
+            "not": "stove_on"
+          },
+          "stove_on"
+        ]
+      },
+      {
+        "F": [
+          40,
+          140,
+          {
+            "G": [
+              0,
+              24,
+              {
+                "and": [
+                  "on_burner",
+                  {
+                    "not": "stove_on"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "G": [
+          405,
+          663,
+          {
+            "not": "on_burner"
+          }
+        ]
+      },
+      {
+        "G": [
+          658,
+          663,
+          {
+            "and": [
+              "stove_on",
+              "on_table",
+              {
+                "not": "on_burner"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "visit_after": {
+    "and": [
+      {
+        "U": [
+          185,
+          197,
+          {
+            "not": "stove_on"
+          },
+          "stove_on"
+        ]
+      },
+      {
+        "G": [
+          0,
+          185,
+          {
+            "not": "on_burner"
+          }
+        ]
+      },
+      {
+        "F": [
+          230,
+          405,
+          {
+            "G": [
+              0,
+              24,
+              {
+                "and": [
+                  "on_burner",
+                  "stove_on"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "G": [
+          658,
+          663,
+          {
+            "and": [
+              "stove_on",
+              "on_table",
+              {
+                "not": "on_burner"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "visit_twice": {
+    "and": [
+      {
+        "U": [
+          185,
+          197,
+          {
+            "not": "stove_on"
+          },
+          "stove_on"
+        ]
+      },
+      {
+        "F": [
+          40,
+          140,
+          {
+            "G": [
+              0,
+              24,
+              {
+                "and": [
+                  "on_burner",
+                  {
+                    "not": "stove_on"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "F": [
+          240,
+          410,
+          {
+            "and": [
+              "on_table",
+              {
+                "F": [
+                  25,
+                  180,
+                  {
+                    "G": [
+                      0,
+                      24,
+                      "on_burner"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "F": [
+          405,
+          570,
+          {
+            "G": [
+              0,
+              24,
+              "on_burner"
+            ]
+          }
+        ]
+      },
+      {
+        "G": [
+          658,
+          663,
+          {
+            "and": [
+              "stove_on",
+              "on_table",
+              {
+                "not": "on_burner"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

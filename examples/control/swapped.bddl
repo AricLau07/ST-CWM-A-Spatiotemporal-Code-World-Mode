@@ -1,0 +1,9 @@
+(define (problem calibrated_two_bay_patrol)
+  (:domain robosuite)
+  (:fixtures floor_1 - floor)
+  (:objects rover_1 - blue_robot magenta_1 - magenta_landmark yellow_1 - yellow_landmark)
+  (:regions
+    (a (:target floor_1))
+    (b (:target floor_1))
+    (hall (:target floor_1)))
+  (:init (On magenta_1 floor_1_b) (On yellow_1 floor_1_a) (On rover_1 floor_1_hall)))

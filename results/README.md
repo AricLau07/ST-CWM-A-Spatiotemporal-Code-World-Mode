@@ -1,0 +1,17 @@
+# Experimental results
+
+Run `python -m results.summarize` from the repository root. The inputs are case-level measurements and adjudications from the manuscript. This command recomputes counts and time shifts without downloading videos or invoking a model.
+
+| File | Unit and denominators | Main readout |
+|---|---|---|
+| [planning_cases.csv](planning_cases.csv) | Two layouts × two bindings × two window families × three variants, with two methods and five nested signal histories per task | Direct natural-language action selection versus rule parsing followed by search. Success requires all five histories. A submission with no executable policy remains in the 24-task denominator. |
+| [render_cases.csv](render_cases.csv) | Navigation and kitchen each contribute 24 four-condition units (192 films including overlays). In navigation, rule encodes layout and cue. In the kitchen, rule identifies the window. | Three-valued visible signal-and-response or visible cooling verdict. Each film has an identifier derived from its bytes. Correct and wrong overlays are generated from an existing ordinary film. |
+| [timing_shifts.csv](timing_shifts.csv) | 12 seeds × four conditions, each comparing an early and a late film | First persistent cooling frame from the registered observer. Compute the mean of the 12 absolute differences between the measured shift and the 24-frame target. |
+| [home_stops.csv](home_stops.csv) | Three homes × two visit orders × four seeds | Judgments from blind movie reading. Each row covers two stops. The six distinct source routes are reused across seeds. |
+| [kitchen_cohort.csv](kitchen_cohort.csv) | 24 poses × two rules (48 branches), of which 44 yielded fitted actions, 88 films and 40 position-calibrated pairs | Passes in fitted simulation and held-out replay, and final-six-frame visual outcomes. Empty film cells mean unavailable. A missing calibrated position excludes that branch only from the terminal conjunction. The heat readout covers all 44 completed pairs. |
+
+The navigation baseline and rule parser both used Qwen3-8B, the same task descriptions and rehearsal observations. The rule arm can search. The treatment effect combines parsing and search. In the kitchen, ordinary heat text, detailed heat-and-contact text, detailed text plus a diffusion coil clamp, and a correct post-render overlay are distinct conditions. Added activity text in the **separate 88-film pot cohort** is a different intervention.
+
+A visible outcome of `unknown` remains in its denominator. Physical contact, support and knob angle require evidence beyond an image of a glowing coil. Repeated seeds and alternate wordings share environments. This release provides the recorded decisions and measurements needed for these tables. The original simulator assets, video archives, diffusion weights and language-model inference are separate from this CPU reproduction.
+
+The action and rendering tables come from the registered 24-unit comparison. Film SHA-256 identifiers are preserved. Kitchen rendering method names are expanded for readability. The home table joins the original six coded films with 18 subsequent reads. The kitchen cohort includes every registered pose/rule pair in the December 6 terminal receipt. The per-seed MAE uses 12 paired differences, not 24 independent film errors. The runnable kitchen manipulation tutorial uses an earlier one-pose development fixture.

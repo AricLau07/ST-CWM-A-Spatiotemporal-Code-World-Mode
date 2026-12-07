@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying ST-CWM manuscript when using this code or its experimental results."
+title: "From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model"
+type: software
+license: MIT
+authors:
+  - family-names: Liu
+    given-names: Zezhi
+  - family-names: Chen
+    given-names: Hongjin
+  - family-names: Sun
+    given-names: Jingwen
+  - family-names: Ren
+    given-names: Shaojie
+  - family-names: Tu
+    given-names: Peiyan
+  - family-names: Gao
+    given-names: Chen
+  - family-names: Jin
+    given-names: Xin
+  - family-names: Chen
+    given-names: Zhibo
