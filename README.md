@@ -26,12 +26,19 @@ python -m examples.render.replay
 python -m st_cwm.control --rule examples/control/early.json --measure-image
 ```
 
+For a new physics rollout, install the optional PyBullet dependencies and run the selected navigation policy's blue branch. This rebuilds the fitted 3D room, checks all 1,231 position and contact samples against the archived rehearsal, and writes 124 geometry-proxy frames.
+
+```bash
+python -m pip install -e ".[physics]"
+python -m examples.control.replay --rule examples/control/late.json --event blue --proxy-frames proxy_late
+```
+
 ## What you can edit
 
 | Experiment | Edit | Observable consequence |
 |---|---|---|
 | [Signal navigation](examples/control/README.md) | Keep the starting image and station bindings, move the second arrival window from frames 58–70 to 75–84 after a cue. Alternatively swap the stations in the BDDL declaration. | The blue-cue policy selects 15 or 28 wait steps. Swapping the bindings redirects the first visit from the left bay to the right one. Eight original velocity programs and their 240 Hz motion traces are included. |
-| [Kitchen manipulation](examples/manipulation/README.md) | Keep the initial scene and final goal, change the required stove visits to zero, once before ignition, once after ignition, or twice with a table return. | Four different controls satisfy their own rule on independent replay. Each violates the other three rules. You can export the selected 663 × 7 action sequence. |
+| [Kitchen manipulation](examples/manipulation/README.md) | Keep the initial scene and final goal, require the pot to stay off the burner, visit before ignition, visit after ignition, or make two visits separated by a table return. | Four different controls satisfy their own rule on independent replay. Each violates the other three rules. This development fixture has one initial pose. You can export the selected 663 × 7 action sequence. |
 | [Event-conditioned rendering](examples/render/README.md) | Hold the robot motion fixed and exchange the measured early and late burner clocks. | Across the pair, 30 of 124 conditioned space-time cells change hot/cold assignment. In the recorded seed-73 H3 videos, cooling moves from frame 615 to 639 for the early motion and from 639 to 618 for the late motion. |
 | [Three-stage verification](examples/audit/README.md) | Apply either cooling window to the same simulator, material-proxy and H3 measurements. | Both original simulated motions pass their own window. After the clock swap, each generated film violates the window of its motion and satisfies the other one. Unknown observations are retained by the monitor. |
 

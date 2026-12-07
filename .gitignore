@@ -6,3 +6,8 @@ __pycache__/
 build/
 dist/
 .DS_Store
+
+# Outputs from the documented examples
+/proxy_late/
+/frame060.png
+/two_visits.npy

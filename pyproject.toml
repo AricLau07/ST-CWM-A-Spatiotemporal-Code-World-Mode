@@ -14,6 +14,7 @@ dependencies = []
 
 [project.optional-dependencies]
 demo = ["numpy>=1.23", "Pillow>=9"]
+physics = ["numpy>=1.23", "Pillow>=9", "pybullet>=3.2.5"]
 
 [tool.setuptools]
 packages = ["st_cwm"]

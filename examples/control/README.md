@@ -29,3 +29,17 @@ L and R are measured left/right bays, H is home, and the integer is a wait in co
 This demonstration selects measured motor commands for two supplied formal rules in one layout. The paper's 24-task language comparison additionally ran model inference and evaluated frozen controls in an independent simulator across five signal histories per task. These steps are outside this example. The fitted rehearsals at frame 9 and the held-out histories used for the reported scores are distinct.
 
 For an internal consistency check, run `python -m unittest discover -s examples/control -p 'test_*.py'`. Image remeasurement and binary motion checks additionally run when their optional libraries are installed.
+
+## Re-running the physical control and exporting its 3D proxy
+
+With NumPy and PyBullet installed, the selected 123 commands can be executed in a fresh, headless simulation. Each 24 Hz control is held for ten 240 Hz rigid-body steps. The replay rebuilds the calibrated rehearsal room from the measured marker centers, floor, divider and gates, then applies the recorded velocity commands to the collision-enabled 0.18 m radius robot. The simulator supplies positions and contact flags. The archive is used afterward to check every one of the 1,231 samples. The fixture uses the fitted rehearsal world and its frame-9 signal. The independent source room and other trigger times in the paper are separate runs.
+
+~~~sh
+python -m examples.control.replay --rule examples/control/late.json --event blue
+python -m examples.control.replay --rule examples/control/early.json --event amber --proxy frame060.png --frame 60
+python -m examples.control.replay --rule examples/control/late.json --event blue --proxy-frames proxy_late
+~~~
+
+Proxy export additionally uses Pillow. A headless PyBullet camera rasterizes the current 3D world at 640×480. The renderer maps visible body IDs to the original grayscale palette and outlines instance boundaries. The last command writes 124 geometry-only frames at 24 Hz; the lamp clock and photorealistic rendering are separate stages. Output paths must be new. The geometry replay has no dependency on Mundo.
+
+One tested setup on Apple Silicon used Python 3.12 with the conda-forge packages `pybullet=3.25`, `numpy` and `pillow`. Across all eight archived command streams, all 9,848 contact observations matched, the largest planar position error was below 4 × 10⁻¹⁵ m, and the proxy at frame 60 matched the experiment's original 3D rasterizer pixel for pixel on this runtime. The CLI allows 10⁻⁸ m for cross-platform floating-point differences and reports the actual maximum.
