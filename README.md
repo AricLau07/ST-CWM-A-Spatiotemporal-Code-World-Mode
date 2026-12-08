@@ -1,6 +1,7 @@
 # ST-CWM · From Editable Task Rules to Robot Videos
 
 PAPER in ARXIV: https://arxiv.org/abs/2612.10326 
+PROJECT WEBSITE：https://ariclau07.github.io/ST-CWM/
 
 **ST-CWM** turns an initial image and an editable robot task into a video. A BDDL scene declaration binds names to objects and regions. A bounded temporal-logic rule says where the robot must go, in what order and when. ST-CWM selects actions in simulation, measures events during execution, and uses those measurements to condition Mundo's H3 renderer. The same rule is then checked against the trajectory, the proxy and the final video.
 
